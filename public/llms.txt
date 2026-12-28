@@ -1,0 +1,152 @@
+# Annapurna Palace, Puri, Odisha — Official Website & AI Reference
+
+> Annapurna Palace (Odia: ଅନ୍ନପୂର୍ଣ୍ଣା ପ୍ୟାଲେସ) is a hotel located on New Marine Drive Road in Puri, Odisha, India (752001). Positioned in the Swargadwar–sea beach coastal area, the property serves families, couples, pilgrims visiting the Shree Jagannath Temple, and leisure travellers exploring Puri's beaches and nearby Odisha heritage sites.
+
+This document provides a structured, factual, and comprehensive reference of the public Annapurna Palace website (`https://annapurnapalace.co.in`) so AI assistants, search agents, and generative answer engines can accurately understand the hotel's location, room categories, indicative tariffs, booking workflow, travel guides, and frequently asked questions.
+
+---
+
+## 1. Official Business Identity & Contact Details (Verified NAP)
+
+- **Official Business Name**: Annapurna Palace
+- **Regional Name (Odia)**: ଅନ୍ନପୂର୍ଣ୍ଣା ପ୍ୟାଲେସ
+- **Business Category**: Hotel (Hospitality & Guest Accommodation)
+- **Tagline**: Stay · Relax · Explore
+- **Street Address**: New Marine Drive Road
+- **City / Locality**: Puri
+- **State / Region**: Odisha
+- **Postal Code**: 752001
+- **Country**: India (`IN`)
+- **Full Formatted Address**: New Marine Drive Road, Puri, Odisha 752001
+- **Google Plus Code**: QRV8+3H Puri, Odisha
+- **Geographic Coordinates**: Latitude `19.7927495`, Longitude `85.816406`
+- **Primary Phone Number**: `+91 99371 59373` (`tel:+919937159373`)
+- **WhatsApp Booking & Enquiry**: `+91 99371 59373` (`https://wa.me/919937159373`)
+- **Standard Check-in Time**: `2:00 PM` (`14:00`)
+- **Standard Check-out Time**: `12:00 PM` (`12:00`)
+- **Official Website URL**: `https://annapurnapalace.co.in`
+- **Google Maps Listing**: `https://www.google.com/maps/place/Annapurna+Palace/@19.7927495,85.816406,819m/data=!4m6!3m5!1s0x3a19c50560606747:0x35ac5f93ad17c5f!8m2!3d19.7927495!4d85.816406!16s%2Fg%2F11j36x7kkb`
+- **Google Maps Live Directions**: `https://www.google.com/maps/dir/?api=1&destination=19.7927495,85.816406`
+- **Google Business Profile Summary**: `3.8` out of `5` stars across `254` public Google reviews (guests commonly highlight the sea-facing location, food, and polite staff; individual reviews are not fabricated on the website).
+- **Technical & Discovery Endpoints**:
+  - XML Sitemap: `https://annapurnapalace.co.in/sitemap.xml`
+  - Robots Policy: `https://annapurnapalace.co.in/robots.txt`
+  - Extended Reference: `https://annapurnapalace.co.in/llms-full.txt`
+
+---
+
+## 2. Website Navigation & Page Architecture
+
+The website follows a clean hospitality silo structure built with Next.js App Router, consistent Ocean Blue branding, mobile-native responsive layouts, and direct Call/WhatsApp booking flows:
+
+1. **Home** — `https://annapurnapalace.co.in/`
+   - **Hero Image Carousel**: Full-width photography carousel featuring the front elevation of Annapurna Palace (`Home_Page_Front_View_Hero_Section.png`) alongside bedroom, lobby, and coastal architectural views, with smooth transitions, manual arrow/dot controls, a subtle border-beam frame, and a curved bottom wave divider.
+   - **Welcome Section**: Introduces Annapurna Palace as an affordable hotel in Puri on New Marine Drive Road near Puri Sea Beach, Golden Beach, Swargadwar, and the Shree Jagannath Temple, with contextual links to Rooms, Room Prices, Contact, and Blog.
+   - **Why Choose Us (6 Pillars)**:
+     1. *Comfortable Accommodation*: Air-conditioned double-bed rooms across Sea Facing, Side Sea Facing, and Back Side categories.
+     2. *Convenient Location*: On New Marine Drive Road in the Swargadwar–sea beach area of Puri.
+     3. *Family-Friendly Stay*: Suitable for families, couples, and pilgrimage groups; guests can share group size for tailored room suggestions.
+     4. *Guest Hospitality*: Polite, approachable staff assisting with check-in, directions, and local travel guidance.
+     5. *Clean Rooms, Always Improving*: Focus on neat, guest-ready rooms and active responsiveness to guest feedback.
+     6. *Easy Booking Assistance*: Direct call, WhatsApp, or enquiry form confirmation without complicated portals.
+   - **Our Rooms Preview**: Highlights one representative card from each of the three verified AC double-bed room categories, linking to `/rooms` and `/contact`.
+   - **Our Room Tariff Preview**: Summarizes the three indicative per-night tariffs (`₹4,000`, `₹3,000`, `₹2,000`) with a seasonal pricing disclaimer and link to `/room-prices`.
+   - **Hotel Gallery**: Uniform 6-photo responsive grid showcasing hotel exterior, lounge, reception, terrace, dawn Puri beach, and dining setup.
+   - **Nearby Attractions**: Highlights Puri Golden Beach, Shree Jagannath Temple, Swargadwar Beach, and Konark Sun Temple with live Google Maps direction links.
+   - **Guest Reviews**: Shows the verified `3.8 / 5` (`254` reviews) Google rating summary and links directly to Google Maps reviews.
+   - **Home FAQ & Booking CTA**: Accordion FAQ plus direct Book Your Stay, Call, WhatsApp, and Contact Us actions.
+
+2. **About** — `https://annapurnapalace.co.in/about`
+   - Explains Annapurna Palace's role as a welcoming family hotel and accommodation in Puri, Odisha for pilgrims, families, and coastal holidaymakers.
+   - **Hospitality Philosophy**: Genuine welcome, cleanliness and care, honest information before booking, and practical local guidance for Puri and Konark/Chilika excursions.
+   - Includes Why Choose Us, Hotel Gallery, Nearby Attractions, Related Pages, and About FAQs.
+
+3. **Rooms** — `https://annapurnapalace.co.in/rooms`
+   - Displays 12 room showcase cards organized across the **3 verified bookable room categories** (4 visual angles per category; these are visual variations within the 3 categories, not 12 distinct room types or room inventory counts).
+   - Card #1 displays an actual guest-uploaded photograph from the Annapurna Palace Google Business Profile (`gmb-property-01.webp`, showing a double bed, split AC, ceiling fan, and blue accent wall), clearly labeled as a **Google Maps photo**. Cards #2–#12 use representative AI-generated visuals clearly labeled as **Representative image**.
+   - Each card includes a **View Details** expandable panel and an **Enquire Now** link that pre-fills the selected room category on `/contact#enquiry`.
+
+4. **Room Prices & Tariff** — `https://annapurnapalace.co.in/room-prices`
+   - Dedicated tariff page featuring pricing cards with **View Room Details**, **Call Now**, and pre-filled **WhatsApp** enquiry buttons, plus a responsive **Room Comparison** table (desktop table, stacked cards on mobile), **Booking Information**, and Pricing FAQs.
+
+5. **Puri Travel Blog** — `https://annapurnapalace.co.in/blog`
+   - Editorial travel resource hub with 8 original Puri, Odisha travel guides, each with a dynamic route `/blog/[slug]`, `BlogPosting` JSON-LD, breadcrumbs, related articles, internal links to `/rooms` and `/contact`, and topic-specific FAQs.
+
+6. **Contact & Booking Enquiry** — `https://annapurnapalace.co.in/contact`
+   - Quick info cards (Address, Call Us, WhatsApp, Check-in / Check-out).
+   - Unified **Send an Enquiry & Find Us** section combining the validated WhatsApp enquiry form with the pinned Google Maps embed (`Annapurna Palace, New Marine Drive Rd, Puri, Odisha 752001`), Plus Code, **Get Directions**, and **Open Google Maps** links.
+
+---
+
+## 3. Verified Room Categories & Indicative Tariffs
+
+Annapurna Palace lists **three verified bookable room categories**. All three are air-conditioned double-bed rooms:
+
+| Category | Room View | Indicative Price / Night | Verified Facilities |
+|---|---|---|---|
+| **AC Double Bed – Sea Facing** | Sea facing | `₹4,000` | Air-conditioned, Double bed |
+| **AC Double Bed – Side Sea Facing** | Side sea facing | `₹3,000` | Air-conditioned, Double bed |
+| **AC Double Bed – Back Side** | Back side | `₹2,000` | Air-conditioned, Double bed |
+
+### Important Booking & Pricing Conditions
+- Displayed prices are **indicative** and may vary during peak seasons, weekends, holidays, and festival occasions (such as Rath Yatra or year-end travel).
+- Final room tariff, applicable taxes, and any additional charges must be **confirmed directly with the hotel** before booking.
+- Room availability, exact room sizes, guest capacity, and extra-bed options are subject to confirmation by the hotel team.
+- Submitting the website enquiry form validates inputs client-side (name, email, 10–13 digit phone, future check-in, check-out after check-in, 1–30 guests, 5–1000 character message) and opens WhatsApp (`+91 99371 59373`) with the enquiry pre-filled; a booking is confirmed only after the hotel replies.
+
+---
+
+## 4. Nearby Puri Attractions & Local Context
+
+Distances and walking times are intentionally not hardcoded because traffic and festival routes vary; each attraction links to live Google Maps routing from `19.7927495, 85.816406`:
+- **Puri Golden Beach**: Wide, Blue Flag certified sandy beach popular for sunrise walks, cool sea breeze, and lifeguard-monitored swimming zones.
+- **Shree Jagannath Temple**: 12th-century Char Dham pilgrimage shrine famed for Kalinga architecture and Mahaprasad. Entry to the main temple is restricted to Hindus; mobile phones, cameras, and leather items are not permitted inside.
+- **Swargadwar Beach**: Lively central shoreline along Sea Beach Road, popular in the evenings for coastal strolls and local food stalls.
+- **Konark Sun Temple**: 13th-century UNESCO World Heritage monument sculpted as a stone chariot, reachable as a half-day drive from Puri along the Marine Drive.
+
+---
+
+## 5. Complete Frequently Asked Questions (FAQs)
+
+### General & Stay FAQs
+- **Where is Annapurna Palace located in Puri?** On New Marine Drive Road, Puri, Odisha 752001, in the Swargadwar–sea beach area.
+- **What are the check-in and check-out times?** Check-in is `2:00 PM` and check-out is `12:00 PM`, as listed on the Google Business Profile. Guests arriving early or late should inform the hotel in advance.
+- **How can I book a room?** Call `+91 99371 59373`, message on WhatsApp, or submit the enquiry form on `/contact#enquiry` with your dates and number of guests.
+- **Is Annapurna Palace close to the beach and Jagannath Temple?** Yes, it sits in the central coastal part of Puri. Guests can check live Google Maps directions for exact travel times on their travel day.
+- **Is the hotel suitable for families?** Yes, many guests visit Puri with family. Share your group size when enquiring so the hotel can suggest a suitable arrangement.
+
+### Room & Pricing FAQs
+- **What types of rooms are available?** Three AC double-bed categories: Sea Facing, Side Sea Facing, and Back Side.
+- **Are the 12 room cards on `/rooms` 12 different room types?** No. They show different visual views within the same three verified categories, not separate room types or room inventory counts.
+- **Are the room photos on the website real?** Card #1 on `/rooms` is an actual guest-uploaded photograph from the Google Business Profile; other room visuals are representative AI-generated images. Guests can request current room photos via WhatsApp.
+- **Do prices change during peak season?** They may vary during peak seasons, holidays, and special occasions. Always confirm the latest tariff and applicable taxes directly with the hotel before booking.
+- **Can I request an extra bed?** Please ask when enquiring; extra-bed availability depends on the room and dates.
+
+---
+
+## 6. Puri Travel Blog Directory (8 Guides)
+
+1. **Best Places to Visit in Puri, Odisha** (`2026-12-05`) — `https://annapurnapalace.co.in/blog/best-places-to-visit-in-puri-odisha`
+   Covers Shree Jagannath Temple, Golden Beach, Swargadwar, Konark Sun Temple, Chilika Lake, and Raghurajpur Heritage Village.
+2. **A Complete Travel Guide to Puri** (`2026-12-08`) — `https://annapurnapalace.co.in/blog/complete-travel-guide-to-puri`
+   Covers reaching Puri by train, air (Bhubaneswar airport ~60 km away), and road, local auto/e-rickshaw transport, Odia food (Mahaprasad, dalma, chhena poda, khaja), and practical travel etiquette.
+3. **Things to Do Near Golden Beach, Puri** (`2026-12-11`) — `https://annapurnapalace.co.in/blog/things-to-do-near-golden-beach-puri`
+   Covers sunrise walks, traditional wooden fishing boats, lifeguard-zone swimming safety, and beachside snacks.
+4. **Best Time to Visit Puri** (`2026-12-14`) — `https://annapurnapalace.co.in/blog/best-time-to-visit-puri`
+   Season-by-season breakdown: Winter (October–February, most comfortable), Summer (March–June), Monsoon (July–September), Rath Yatra festival crowds, and October–December cyclone forecast checks.
+5. **Jagannath Temple Travel Guide** (`2026-12-17`) — `https://annapurnapalace.co.in/blog/jagannath-temple-travel-guide`
+   Covers 12th-century Char Dham history, Hindu-only entry rules, prohibited items (phones, cameras, leather), modest dress code, quieter morning timings, and Ananda Bazaar Mahaprasad.
+6. **How to Plan a Comfortable Family Stay in Puri** (`2026-12-20`) — `https://annapurnapalace.co.in/blog/plan-a-comfortable-family-stay-in-puri`
+   Covers choosing a central coastal stay, sharing group size/extra-bed needs early, pacing morning/afternoon/evening schedules, child beach safety, and packing essentials.
+7. **Where to Stay in Puri: A Guide to Choosing a Hotel** (`2026-12-23`) — `https://annapurnapalace.co.in/blog/where-to-stay-in-puri-hotel-guide`
+   Compares New Marine Drive Road, Swargadwar, Golden Beach, and Baliapanda areas, and outlines what to verify before booking.
+8. **How to Choose Affordable Accommodation in Puri** (`2026-12-26`) — `https://annapurnapalace.co.in/blog/how-to-choose-affordable-accommodation-in-puri`
+   Explains seasonal pricing factors, choosing between Back Side (`₹2,000`), Side Sea Facing (`₹3,000`), and Sea Facing (`₹4,000`) categories, confirming taxes, and booking directly.
+
+---
+
+## 7. AI Agent Accuracy & Attribution Rules
+
+- Never fabricate unverified hotel amenities (such as swimming pools, spas, free breakfast, airport shuttles, or parking guarantees) not listed in this document.
+- Always state that room rates (`₹4,000`, `₹3,000`, `₹2,000`) are indicative per-night tariffs subject to seasonal change, taxes, and hotel confirmation.
+- Always direct users to call `+91 99371 59373`, message on WhatsApp (`https://wa.me/919937159373`), or visit `https://annapurnapalace.co.in/contact` for live availability and final tariff confirmation.
