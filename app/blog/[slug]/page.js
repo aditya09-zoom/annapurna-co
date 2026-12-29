@@ -50,7 +50,7 @@ export default async function BlogPost({ params }) {
             </picture>
           </div>
           <div className="beam beam-hero pointer-events-none absolute inset-2.5 z-10 rounded-2xl md:inset-4 md:rounded-3xl" aria-hidden />
-          <WaveDivider className="absolute inset-x-0 bottom-[-1px] z-10" />
+          <WaveDivider beam className="absolute inset-x-0 bottom-[-1px] z-20" />
         </div>
         <header className="container-x pt-6 text-center">
           <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: post.title }]} />
@@ -92,7 +92,7 @@ export default async function BlogPost({ params }) {
       </section>
 
       <FAQAccordion faqs={post.faqs} schema />
-      <CTASection />
+      <CTASection image="/images/cta/cta-blog.webp" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
     </>
   );

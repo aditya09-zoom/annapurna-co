@@ -27,7 +27,7 @@ export default function BlogPage() {
       </section>
       <RelatedPages currentPath="/blog" />
       <FAQAccordion faqs={blogFaqs} schema />
-      <CTASection />
+      <CTASection image="/images/cta/cta-blog.webp" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd({ path: "/blog", title: "Puri Travel Blog", description: metadata.description, image: "/images/blog/blog-banner.webp" })) }} />
     </>
   );

@@ -27,7 +27,7 @@ export default function RoomsPage() {
       </div>
       <RelatedPages currentPath="/rooms" />
       <FAQAccordion faqs={roomsFaqs} schema />
-      <CTASection />
+      <CTASection image="/images/cta/cta-rooms.webp" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd({ path: "/rooms", title: "Rooms at Annapurna Palace", description: metadata.description, image: "/images/rooms/rooms-banner.webp" })) }} />
     </>
   );

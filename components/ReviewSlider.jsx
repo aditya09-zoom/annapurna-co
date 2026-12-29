@@ -1,7 +1,8 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { FaChevronLeft, FaChevronRight, FaGoogle, FaStar } from "react-icons/fa";
+import { FaChevronLeft, FaChevronRight, FaStar } from "react-icons/fa";
+import { FcGoogle } from "react-icons/fc";
 import { reviews } from "@/data/reviews";
 import { site } from "@/config/site";
 import SectionHeading from "./SectionHeading";
@@ -48,7 +49,7 @@ export default function ReviewSlider() {
 
         <div className="mb-8 flex flex-wrap items-center justify-center gap-3 text-sm">
           <span className="inline-flex items-center gap-2 rounded-full border border-navy/10 bg-white px-4 py-2 font-semibold text-navy shadow-card">
-            <FaGoogle className="text-ocean" aria-hidden />
+            <FcGoogle className="text-lg" aria-hidden />
             <span>{value} / 5</span>
             <Stars n={Math.round(value)} />
             <span className="font-normal text-ink-soft">({count} Google reviews)</span>
@@ -67,8 +68,13 @@ export default function ReviewSlider() {
                   <div>
                     <div className="flex items-center justify-between gap-2">
                       <Stars n={r.rating} />
-                      <span className="inline-flex items-center gap-1 text-xs font-medium text-ink-soft">
-                        <FaGoogle className="text-ocean" aria-hidden /> {r.source || "Google"}
+                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-ink-soft">
+                        {r.source === "Tripadvisor" ? (
+                          <FaStar className="text-emerald-600" aria-hidden />
+                        ) : (
+                          <FcGoogle className="text-sm" aria-hidden />
+                        )}
+                        {r.source || "Google"}
                       </span>
                     </div>
                     <blockquote className="mt-4 text-sm leading-relaxed text-ink-soft">&ldquo;{r.text}&rdquo;</blockquote>

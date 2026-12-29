@@ -1,8 +1,8 @@
 "use client";
 import { useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { FaWhatsapp } from "react-icons/fa";
-import { whatsappLink } from "@/config/site";
+import { FaPhoneAlt, FaWhatsapp } from "react-icons/fa";
+import { phoneLink, whatsappLink } from "@/config/site";
 import { getRoom, enquiryMessage } from "@/data/rooms";
 
 const today = () => new Date().toISOString().slice(0, 10);
@@ -36,11 +36,11 @@ function Field({ label, error, id, children }) {
     </div>
   );
 }
-const inputCls = "w-full rounded-xl border border-navy/15 bg-white px-4 py-3 text-navy outline-none transition focus:border-ocean focus:ring-2 focus:ring-ocean/25";
+const inputCls = "w-full rounded-xl border border-navy/15 bg-bg/40 px-4 py-3 text-sm text-navy placeholder:text-ink-soft/60 outline-none transition focus:border-ocean focus:bg-white focus:ring-2 focus:ring-ocean/20";
 
-export default function ContactForm() {
+export default function ContactForm({ defaultRoom = "" }) {
   const params = useSearchParams();
-  const room = params.get("room");
+  const room = params.get("room") || defaultRoom;
   const [v, setV] = useState({ ...initial, message: getRoom(room || "") ? enquiryMessage(getRoom(room).name) : "" });
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState({ type: "idle", text: "" });
@@ -74,26 +74,44 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={onSubmit} noValidate className="grid gap-4 sm:grid-cols-2">
-            <Field id="name" label="Full Name" error={errors.name}><input id="name" name="name" autoComplete="name" className={inputCls} value={v.name} onChange={set("name")} {...aria("name")} /></Field>
-      <Field id="email" label="Email" error={errors.email}><input id="email" name="email" type="email" autoComplete="email" className={inputCls} value={v.email} onChange={set("email")} {...aria("email")} /></Field>
-      <Field id="phone" label="Phone Number" error={errors.phone}><input id="phone" name="phone" type="tel" autoComplete="tel" inputMode="tel" className={inputCls} value={v.phone} onChange={set("phone")} {...aria("phone")} /></Field>
+      <Field id="name" label="Full Name" error={errors.name}><input id="name" name="name" autoComplete="name" placeholder="Your full name" className={inputCls} value={v.name} onChange={set("name")} {...aria("name")} /></Field>
+      <Field id="email" label="Email" error={errors.email}><input id="email" name="email" type="email" autoComplete="email" placeholder="you@example.com" className={inputCls} value={v.email} onChange={set("email")} {...aria("email")} /></Field>
+      <Field id="phone" label="Phone Number" error={errors.phone}><input id="phone" name="phone" type="tel" autoComplete="tel" inputMode="tel" placeholder="+91 98765 43210" className={inputCls} value={v.phone} onChange={set("phone")} {...aria("phone")} /></Field>
       <Field id="guests" label="Number of Guests" error={errors.guests}><input id="guests" name="guests" type="number" min="1" max="30" inputMode="numeric" className={inputCls} value={v.guests} onChange={set("guests")} {...aria("guests")} /></Field>
       <Field id="checkIn" label="Check-in Date" error={errors.checkIn}><input id="checkIn" name="checkIn" type="date" min={today()} className={inputCls} value={v.checkIn} onChange={set("checkIn")} {...aria("checkIn")} /></Field>
       <Field id="checkOut" label="Check-out Date" error={errors.checkOut}><input id="checkOut" name="checkOut" type="date" min={v.checkIn || today()} className={inputCls} value={v.checkOut} onChange={set("checkOut")} {...aria("checkOut")} /></Field>
       <div className="sm:col-span-2">
-        <Field id="message" label="Message" error={errors.message}><textarea id="message" name="message" rows={4} className={inputCls} value={v.message} onChange={set("message")} {...aria("message")} /></Field>
+        <Field id="message" label="Message / Stay Preferences" error={errors.message}><textarea id="message" name="message" rows={4} placeholder="Preferred room category (Sea Facing, Side Sea Facing, or Back Side), arrival time, or special requests..." className={inputCls} value={v.message} onChange={set("message")} {...aria("message")} /></Field>
       </div>
 
       <div className="sm:col-span-2" aria-live="polite">
-        {status.type === "success" && <p role="status" className="rounded-xl bg-green-50 px-4 py-3 text-sm font-medium text-green-800">{status.text}</p>}
+        {status.type === "success" && <p role="status" className="rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm font-medium text-green-800">{status.text}</p>}
         {status.type === "error" && (
-          <div role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-800">
+          <div role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
             {status.text}
           </div>
         )}
       </div>
-      <div className="flex flex-col gap-3 sm:col-span-2 sm:flex-row sm:justify-center">
-        <button type="submit" className="btn btn-primary"><FaWhatsapp aria-hidden /> Send Enquiry on WhatsApp</button>
+      <div className="flex flex-col items-center justify-center gap-2.5 pt-2 text-center sm:col-span-2">
+        <div className="flex w-full items-center justify-center gap-3">
+          <button
+            type="submit"
+            aria-label="Send enquiry on WhatsApp"
+            title="Send enquiry on WhatsApp"
+            className="btn flex-1 bg-[#25D366] text-white shadow-[0_8px_18px_-8px_rgba(37,211,102,0.65)] hover:bg-[#1ebe5d]"
+          >
+            <FaWhatsapp className="text-2xl" aria-hidden />
+          </button>
+          <a
+            href={phoneLink}
+            aria-label="Call Annapurna Palace"
+            title="Call Now"
+            className="btn btn-primary flex-1"
+          >
+            <FaPhoneAlt className="text-lg" aria-hidden />
+          </a>
+        </div>
+        <p className="text-xs text-ink-soft">No advance payment on this form &middot; Direct reply from our hotel desk.</p>
       </div>
     </form>
   );

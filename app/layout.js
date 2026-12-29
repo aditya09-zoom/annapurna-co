@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import FloatingContact from "@/components/FloatingContact";
 import StickyBottomBar from "@/components/StickyBottomBar";
 import ButtonLoader from "@/components/ButtonLoader";
+import WelcomeContactPopup from "@/components/WelcomeContactPopup";
 import Analytics from "@/components/Analytics";
 import { site } from "@/config/site";
 import { seo } from "@/config/seo";
@@ -45,6 +46,7 @@ export default function RootLayout({ children }) {
         <Footer />
         <FloatingContact />
         <StickyBottomBar />
+        <WelcomeContactPopup />
         <ButtonLoader />
         <Analytics />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hotelJsonLd()) }} />

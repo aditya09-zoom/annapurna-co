@@ -24,7 +24,7 @@ export default function Gallery({ showAll = true, heading = "Hotel Gallery" }) {
           ))}
         </div>
         {showAll && (
-          <div className="mt-10 text-center"><Link href="/about#gallery" className="btn btn-outline">View All</Link></div>
+          <div className="mt-10 text-center"><Link href="/gallery" className="btn btn-outline">View All</Link></div>
         )}
       </div>
     </section>
