@@ -24,14 +24,10 @@ export const metadata = {
   openGraph: { siteName: site.name, locale: "en_IN", type: "website" },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
-  ...(process.env.NEXT_PUBLIC_GSC_VERIFICATION || process.env.NEXT_PUBLIC_BING_VERIFICATION
-    ? {
-        verification: {
-          ...(process.env.NEXT_PUBLIC_GSC_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } : {}),
-          ...(process.env.NEXT_PUBLIC_BING_VERIFICATION ? { other: { "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION } } : {}),
-        },
-      }
-    : {}),
+  verification: {
+    google: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "i_hfq-VkmBZgsUEIm2Lbv7C6R8KeJc5dIHa-xoZy1O8",
+    ...(process.env.NEXT_PUBLIC_BING_VERIFICATION ? { other: { "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION } } : {}),
+  },
 };
 
 export const viewport = { themeColor: "#003870", width: "device-width", initialScale: 1 };
