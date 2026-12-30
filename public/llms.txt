@@ -20,8 +20,8 @@ This document provides a structured, factual, and comprehensive reference of the
 - **Full Formatted Address**: New Marine Drive Road, Puri, Odisha 752001
 - **Google Plus Code**: QRV8+3H Puri, Odisha
 - **Geographic Coordinates**: Latitude `19.7927495`, Longitude `85.816406`
-- **Primary Phone Number**: `+91 99371 59373` (`tel:+919937159373`)
-- **WhatsApp Booking & Enquiry**: `+91 99371 59373` (`https://wa.me/919937159373`)
+- **Primary Phone Number**: `+91 89556 96335` (`tel:+918955696335`)
+- **WhatsApp Booking & Enquiry**: `+91 89556 96335` (`https://wa.me/918955696335`)
 - **Standard Check-in Time**: `2:00 PM` (`14:00`)
 - **Standard Check-out Time**: `12:00 PM` (`12:00`)
 - **Official Website URL**: `https://annapurnapalace.co.in`
@@ -92,7 +92,7 @@ Annapurna Palace lists **three verified bookable room categories**. All three ar
 - Displayed prices are **indicative** and may vary during peak seasons, weekends, holidays, and festival occasions (such as Rath Yatra or year-end travel).
 - Final room tariff, applicable taxes, and any additional charges must be **confirmed directly with the hotel** before booking.
 - Room availability, exact room sizes, guest capacity, and extra-bed options are subject to confirmation by the hotel team.
-- Submitting the website enquiry form validates inputs client-side (name, email, 10–13 digit phone, future check-in, check-out after check-in, 1–30 guests, 5–1000 character message) and opens WhatsApp (`+91 99371 59373`) with the enquiry pre-filled; a booking is confirmed only after the hotel replies.
+- Submitting the website enquiry form validates inputs client-side (name, email, 10–13 digit phone, future check-in, check-out after check-in, 1–30 guests, 5–1000 character message) and opens WhatsApp (`+91 89556 96335`) with the enquiry pre-filled; a booking is confirmed only after the hotel replies.
 
 ---
 
@@ -111,7 +111,7 @@ Distances and walking times are intentionally not hardcoded because traffic and 
 ### General & Stay FAQs
 - **Where is Annapurna Palace located in Puri?** On New Marine Drive Road, Puri, Odisha 752001, in the Swargadwar–sea beach area.
 - **What are the check-in and check-out times?** Check-in is `2:00 PM` and check-out is `12:00 PM`, as listed on the Google Business Profile. Guests arriving early or late should inform the hotel in advance.
-- **How can I book a room?** Call `+91 99371 59373`, message on WhatsApp, or submit the enquiry form on `/contact#enquiry` with your dates and number of guests.
+- **How can I book a room?** Call `+91 89556 96335`, message on WhatsApp, or submit the enquiry form on `/contact#enquiry` with your dates and number of guests.
 - **Is Annapurna Palace close to the beach and Jagannath Temple?** Yes, it sits in the central coastal part of Puri. Guests can check live Google Maps directions for exact travel times on their travel day.
 - **Is the hotel suitable for families?** Yes, many guests visit Puri with family. Share your group size when enquiring so the hotel can suggest a suitable arrangement.
 
@@ -149,4 +149,4 @@ Distances and walking times are intentionally not hardcoded because traffic and 
 
 - Never fabricate unverified hotel amenities (such as swimming pools, spas, free breakfast, airport shuttles, or parking guarantees) not listed in this document.
 - Always state that room rates (`₹4,000`, `₹3,000`, `₹2,000`) are indicative per-night tariffs subject to seasonal change, taxes, and hotel confirmation.
-- Always direct users to call `+91 99371 59373`, message on WhatsApp (`https://wa.me/919937159373`), or visit `https://annapurnapalace.co.in/contact` for live availability and final tariff confirmation.
+- Always direct users to call `+91 89556 96335`, message on WhatsApp (`https://wa.me/918955696335`), or visit `https://annapurnapalace.co.in/contact` for live availability and final tariff confirmation.

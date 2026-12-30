@@ -15,7 +15,7 @@ import { site, phoneLink, whatsappLink } from "@/config/site";
 
 export const metadata = pageMeta({
   title: "Contact – Hotel in New Marine Drive Puri",
-  description: "Contact Annapurna Palace on New Marine Drive Road, Puri, Odisha — near Puri Sea Beach and Golden Beach. Call +91 99371 59373, WhatsApp, or get Google Maps directions.",
+  description: "Contact Annapurna Palace on New Marine Drive Road, Puri, Odisha — near Puri Sea Beach and Golden Beach. Call +91 89556 96335, WhatsApp, or get Google Maps directions.",
   path: "/contact",
   image: "/images/cta/contact-banner.webp",
   keywords: ["Hotel in New Marine Drive Puri", "Hotel Near Puri Sea Beach", "Hotel Near Golden Beach Puri", "Hotel Near Swargadwar Beach", "Hotel Booking in Puri Odisha"],

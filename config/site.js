@@ -1,10 +1,4 @@
-/**
- * Central site / contact configuration. Update details here only.
- * Source: Google Maps listing "Annapurna Palace" (place id 0x3a19c50560606747:0x35ac5f93ad17c5f, /g/11j36x7kkb).
- * - Address, coordinates, check-in/out: read from the listing.
- * - Phone / WhatsApp: the listing shows no phone; number below was confirmed by the owner.
- */
-const PHONE_E164 = "919937159373"; // WhatsApp-style number: country code + number, no plus
+const PHONE_E164 = "918955696335"; // WhatsApp-style number: country code + number, no plus
 
 export const site = {
   name: "Annapurna Palace",
@@ -16,7 +10,7 @@ export const site = {
   description:
     "Annapurna Palace is a hotel on New Marine Drive Road, Puri, Odisha – a comfortable base for visiting Puri's beaches and the Jagannath Temple.",
   phoneE164: `+${PHONE_E164}`,
-  phoneDisplay: "+91 99371 59373",
+  phoneDisplay: "+91 89556 96335",
   whatsappNumber: PHONE_E164,
   whatsappMessage: "Hello Annapurna Palace, I would like to enquire about a stay in Puri.",
   email: "", // not publicly listed – leave blank until verified
