@@ -217,7 +217,7 @@ export const posts = [
     faqs: [
       { q: "What is the starting indicative room price at Annapurna Palace?", a: "Indicative rates start at ₹2,000 per night for AC Double Bed – Back Side, ₹3,000 for Side Sea Facing, and ₹4,000 for Sea Facing. Always confirm current rates with the hotel." },
       { q: "Do hotel prices in Puri change during festivals?", a: "Yes, peak seasons, holidays, and festivals usually affect availability and tariffs." },
-      { q: "How can I check current rates?", a: "Call +91 89556 96335, message on WhatsApp, or use the enquiry form on our Contact page." },
+      { q: "How can I check current rates?", a: "Call +91 89556 96338, message on WhatsApp, or use the enquiry form on our Contact page." },
     ],
   },
 ];

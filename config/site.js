@@ -1,4 +1,4 @@
-const PHONE_E164 = "918955696335"; // WhatsApp-style number: country code + number, no plus
+const PHONE_E164 = "918955696338"; // WhatsApp-style number: country code + number, no plus
 
 export const site = {
   name: "Annapurna Palace",
@@ -10,7 +10,7 @@ export const site = {
   description:
     "Annapurna Palace is a hotel on New Marine Drive Road, Puri, Odisha – a comfortable base for visiting Puri's beaches and the Jagannath Temple.",
   phoneE164: `+${PHONE_E164}`,
-  phoneDisplay: "+91 89556 96335",
+  phoneDisplay: "+91 89556 96338",
   whatsappNumber: PHONE_E164,
   whatsappMessage: "Hello Annapurna Palace, I would like to enquire about a stay in Puri.",
   email: "", // not publicly listed – leave blank until verified
